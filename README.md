@@ -18,6 +18,8 @@ Tool page and demo snapshot: https://hmsk.life/tools/skew-map/
 > make your own decisions at your own risk. Keep the disclaimer footer in
 > `index.html` if you put this board in front of anyone.
 
+[![Skew Map: screenshot](https://hmsk.life/assets/images/tools/skew-map.png)](https://hmsk.life/tools/skew-map/)
+
 ## Run it
 
 Python 3 (tested with 3.12).
